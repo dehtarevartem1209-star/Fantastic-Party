@@ -1,0 +1,31 @@
+body {
+    font-family: sans-serif;
+    padding: 0px;
+}
+header {
+    background-color: lightblue;
+    padding: 10px;
+}
+h1 {
+    text-align: center;
+    background-color: lightblue;
+    color: green
+}
+footer p {
+    border: 2px solid black;
+    background-color: green;
+    color: white;
+    padding: 10px
+}
+.product {
+    background-color: darkorange;
+    padding: 10px;
+    border-radius: 10px;
+    border: 5px solid darkred
+}
+p {
+    font-size: 20px;
+}
+h2 {
+    color: navy;
+}
